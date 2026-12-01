@@ -1,7 +1,26 @@
 [theme]
 base = "light"
+
+# Page and text
 backgroundColor = "#F7F7F5"
-secondaryBackgroundColor = "#E8ECF7"
-primaryColor = "#FA4616"
+secondaryBackgroundColor = "#E3E9F8"
 textColor = "#14213D"
 font = "sans serif"
+
+# UF Orange: buttons, highlights, selected boxes
+primaryColor = "#FA4616"
+
+# Borders around the number boxes (UF Blue)
+showWidgetBorder = true
+borderColor = "#0021A5"
+
+# Tables: UF Blue header row with white text
+dataframeHeaderBackgroundColor = "#0021A5"
+dataframeHeaderTextColor = "#FFFFFF"
+
+# Makes :blue[...] and :orange[...] text use the exact UF colors
+blueColor = "#0021A5"
+blueTextColor = "#0021A5"
+orangeColor = "#FA4616"
+orangeTextColor = "#FA4616"
+linkColor = "#0021A5"
