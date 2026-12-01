@@ -1,10 +1,10 @@
 [theme]
 base = "light"
 
-# Page and text
+# Page and text (textColor also sets the table cell text)
 backgroundColor = "#F7F7F5"
 secondaryBackgroundColor = "#E3E9F8"
-textColor = "#14213D"
+textColor = "#0B1530"
 font = "sans serif"
 
 # UF Orange: buttons, highlights, selected boxes
@@ -14,9 +14,10 @@ primaryColor = "#FA4616"
 showWidgetBorder = true
 borderColor = "#0021A5"
 
-# Tables: UF Blue header row with white text
-dataframeHeaderBackgroundColor = "#0021A5"
-dataframeHeaderTextColor = "#FFFFFF"
+# Tables: light blue header row with dark text
+dataframeHeaderBackgroundColor = "#E3E9F8"
+dataframeHeaderTextColor = "#0B1530"
+dataframeBorderColor = "#B8C3E6"
 
 # Makes :blue[...] and :orange[...] text use the exact UF colors
 blueColor = "#0021A5"
