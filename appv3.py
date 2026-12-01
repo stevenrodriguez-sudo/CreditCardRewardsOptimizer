@@ -16,6 +16,8 @@ import streamlit as st
 #   #0021A5 = UF Blue                #FA4616 = UF Orange
 #   #E3E9F8 = light blue boxes       #B8C3E6 = light blue lines
 st.markdown("""
+
+.stNumberInput button { display: none !important; }
 <style>
 /* Page background and text */
 .stApp { background-color: #F7F7F5; }
