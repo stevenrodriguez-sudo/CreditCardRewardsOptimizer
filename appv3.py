@@ -23,7 +23,7 @@ st.markdown("""
 
 /* Title in UF Blue, section headings in UF Orange */
 h1 { color: #0021A5 !important; }
-h2, h3 { color: #FA4616 !important; }
+h2, h3 { color: #0021A5 !important; } 
 
 /* Number boxes: light blue with a UF Blue border, orange when clicked */
 [data-testid="stNumberInputContainer"], div[data-baseweb="input"] { background-color: #E3E9F8 !important; border: 1px solid #0021A5 !important; }
